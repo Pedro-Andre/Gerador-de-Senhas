@@ -6,7 +6,7 @@ Um aplicativo React Native simples construído com Expo para gerar e copiar senh
 
 O app possui uma tela principal com:
 
-![Imagem do Aplicativo](../a.jpeg)
+![Imagem do Aplicativo](./a.jpeg)
 
 - um campo de senha que exibe o valor gerado
 - botão para gerar uma nova senha
